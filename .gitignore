@@ -1,59 +1,42 @@
-.tools/
-.DS_Store
-
+# Build outputs
+target/
 *.class
-*.log
-*.lock
-*.dat
-*.crc
-*.bin
-
-# Package Files #
 *.jar
 *.war
 *.ear
-target/
+/core/dependency-reduced-pom.xml
+
+# Local tooling and archived dependencies
+/.tools/
+__pycache__/
+/core/lib/
+/core/lib.zip
+/raster/lib/
+/visualization/lib/
+/core/src/bin/
+
+# Local data and Spark outputs
+/examples/data/
+spark-warehouse/
+metastore_db/
 store/
 check/
 indexdata/
-./Spatiotemporal_data_management_system/store/
+tem/
+*.log
+*.lock
+*.crc
 
-# idea
+# IDE and operating system files
+.DS_Store
 .idea/
-*.iml/
-
-*velocity.log*
-
-### STS ###
-.apt_generated
-.factorypath
-.springBeans
-
-### IntelliJ IDEA ###
 *.iml
 *.ipr
 *.iws
-.idea
+.apt_generated
+.factorypath
+.springBeans
 .classpath
 .project
 .settings/
-bin/
-
-*.log
-tem/
-
-#rebel
 *rebel.xml*
-
-
-
-# Local Python helpers and Spark scratch data
-__pycache__/
-spark-warehouse/
-metastore_db/
-
-/core/lib.zip
-
-# Optional local example datasets
-/examples/data/
-!/raster/src/test/resources/intersections0.dat

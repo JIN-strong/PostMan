@@ -40,9 +40,12 @@ The verified baseline is:
 - GeoTools 28.3
 - Python 3.8 or newer for the local build scripts
 
-You do not need a preinstalled Scala, Spark, or Hadoop cluster for local mode. The first setup
-may download a project-local JDK and Maven installation, and resolves dependencies from Maven
-Central and OSGeo.
+The setup script uses Bash and Python 3.8 or newer. On Apple Silicon macOS it can download a
+project-local JDK 11. On other platforms, set `JAVA_HOME` to your JDK 11 installation before
+running setup and keep it set when running `scripts/local.py`.
+
+Local mode runs Spark using Maven-resolved dependencies. A fresh setup needs access to Maven
+Central and OSGeo. If Maven is unavailable on `PATH`, the setup script downloads it locally.
 
 ## Quick Start
 
