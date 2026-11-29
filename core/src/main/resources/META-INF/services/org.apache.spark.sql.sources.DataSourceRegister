@@ -1,0 +1,7 @@
+org.apache.spark.sql.execution.datasources.parquet.geoparquet.GeoParquetFileFormat
+org.stanalysis.io.formatv2.geojsonv2.GeoJSONSourcev2
+org.stanalysis.io.formatv2.shapefilev2.ShapefileDataSourcev2
+org.stanalysis.io.formatv2.RTreeSource
+org.stanalysis.io.formatv2.gpxv2.GPXSource
+org.stanalysis.io.formatv2.kmlv2.KMLSourcev2
+org.stanalysis.io.formatv2.kmlv2.KMZSourcev2

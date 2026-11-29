@@ -1,0 +1,44 @@
+Third-party source attribution
+
+Original copyright and license notices remain in their source files.
+The following author credits are retained here from the imported code.
+
+core/src/main/java/org/stanalysis/common/util/BitArray.java
+  @author Ahmed Eldawy
+
+raster/src/main/java/org/stanalysis/raster/Collector.java
+  Created by Ahmed Eldawy on 5/19/2017.
+
+raster/src/main/java/org/stanalysis/raster/GeoTiffException.java
+  @author Bryce Nordgren / USDA Forest Service
+  @author Simone Giannecchini
+
+raster/src/main/java/org/stanalysis/raster/GeoTiffMetadata2CRSAdapter.java
+  @author Bryce Nordgren / USDA Forest Service
+  @author Simone Giannecchini
+  @author Daniele Romagnoli
+
+raster/src/main/java/org/stanalysis/raster/Statistics.java
+  Created by Ahmed Eldawy on 5/16/2017.
+
+raster/src/main/java/org/stanalysis/raster/common/util/Parallel.java
+  @author Ahmed Eldawy
+
+visualization/src/main/java/org/stanalysis/vis/ImageCanvas.java
+  @author Ahmed Eldawy
+
+visualization/src/main/java/org/stanalysis/vis/ImageOutputFormat.java
+  @author Ahmed Eldawy
+
+visualization/src/main/java/org/stanalysis/vis/SimpleGraphics.java
+  @author eldawy
+
+visualization/src/main/java/org/stanalysis/vis/SingleLevelPlotHelper.java
+  @author Ahmed Eldawy
+
+visualization/src/main/java/org/stanalysis/vis/SubPyramid.java
+  Created by Ahmed Eldawy on 1/2/18.
+
+visualization/src/main/java/org/stanalysis/vis/TileIndex.java
+  @author Ahmed Eldawy
+

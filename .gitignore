@@ -1,0 +1,59 @@
+.tools/
+.DS_Store
+
+*.class
+*.log
+*.lock
+*.dat
+*.crc
+*.bin
+
+# Package Files #
+*.jar
+*.war
+*.ear
+target/
+store/
+check/
+indexdata/
+./Spatiotemporal_data_management_system/store/
+
+# idea
+.idea/
+*.iml/
+
+*velocity.log*
+
+### STS ###
+.apt_generated
+.factorypath
+.springBeans
+
+### IntelliJ IDEA ###
+*.iml
+*.ipr
+*.iws
+.idea
+.classpath
+.project
+.settings/
+bin/
+
+*.log
+tem/
+
+#rebel
+*rebel.xml*
+
+
+
+# Local Python helpers and Spark scratch data
+__pycache__/
+spark-warehouse/
+metastore_db/
+
+/core/lib.zip
+
+# Optional local example datasets
+/examples/data/
+!/raster/src/test/resources/intersections0.dat

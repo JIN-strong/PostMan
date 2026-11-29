@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<stanalysis>
+    <Operations>
+        <Operation>org.stanalysis.cli.Cat</Operation>
+        <Operation>org.stanalysis.cli.GeometricSummary</Operation>
+        <Operation>org.stanalysis.cli.Histogram</Operation>
+        <Operation>org.stanalysis.cli.Partition</Operation>
+        <Operation>org.stanalysis.cli.SpatialJoin</Operation>
+        <Operation>org.stanalysis.cli.GriddedSummary</Operation>
+        <Operation>org.stanalysis.cli.ComputeIndexMetadata</Operation>
+
+
+    </Operations>
+    <!-- Classes that implement the interface SpatialPartitioner
+      which are also annotated with class SpatialPartitioner.Metadata -->
+    <SpatialPartitioners>
+        <Partitioner>org.stanalysis.core.partitioner.GridPartitioner</Partitioner>
+        <Partitioner>org.stanalysis.core.partitioner.KDTreePartitioner</Partitioner>
+        <Partitioner>org.stanalysis.core.partitioner.rtree.AbstractRTreeBBPartitioner$RTreeOriginalBBPartitioner</Partitioner>
+        <Partitioner>org.stanalysis.core.partitioner.rtree.AbstractRTreeBBPartitioner$RStarTreeBBPartitioner</Partitioner>
+        <Partitioner>org.stanalysis.core.partitioner.rtree.AbstractRTreeBBPartitioner$RRStarTreeBBPartitioner</Partitioner>
+        <Partitioner>org.stanalysis.core.partitioner.rtree.RSBalancePartitioner</Partitioner>
+        <Partitioner>org.stanalysis.core.partitioner.rtree.STRPartitioner</Partitioner>
+        <Partitioner>org.stanalysis.core.partitioner.Hibert.HilbertPartitioner</Partitioner>
+        <Partitioner>org.stanalysis.core.partitioner.ZCurvePartitioner</Partitioner>
+    </SpatialPartitioners>
+
+    <!-- Classes that implement the interface FeatureWriter
+    which are also annotated with class FeatureWriter.Metadata -->
+    <Writers>
+        <Writer>org.stanalysis.io.formatv1.csv.CSVFeatureWriter</Writer>
+        <Writer>org.stanalysis.io.formatv1.shapefile.ShapefileFeatureWriter</Writer>
+        <Writer>org.stanalysis.io.formatv1.shapefile.CompressedShapefileWriter</Writer>
+        <Writer>org.stanalysis.io.formatv1.geojson.GeoJSONFeatureWriter</Writer>
+        <Writer>org.stanalysis.io.formatv1.otherFormat.KMLFeatureWriter</Writer>
+        <Writer>org.stanalysis.io.formatv1.otherFormat.KMZFeatureWriter</Writer>
+        <Writer>org.stanalysis.io.formatv1.rtree.RTreeFeatureWriter</Writer>
+        <Writer>org.stanalysis.io.formatv1.json.JsonWKTWriter</Writer>
+    </Writers>
+
+    <!-- Classes that implement the interface FeatureReader
+    which are also annotated with class FeatureReader.Metadata -->
+    <Readers>
+        <Reader>org.stanalysis.io.formatv1.csv.CSVFeatureReader</Reader>
+        <Reader>org.stanalysis.io.formatv1.shapefile.ShapefileFeatureReader</Reader>
+        <Reader>org.stanalysis.io.formatv1.geojson.GeoJSONFeatureReader</Reader>
+        <Reader>org.stanalysis.io.formatv1.gpx.GPXReader</Reader>
+        <Reader>org.stanalysis.io.formatv1.rtree.RTreeFeatureReader</Reader>
+        <Reader>org.stanalysis.io.formatv1.otherFormat.JsonWKTReader</Reader>
+    </Readers>
+
+    <Operations>
+        <Operation>org.stanalysis.common.web.STServer</Operation>
+    </Operations>
+
+    <WebHandlers>
+        <WebHandler>org.stanalysis.common.web.StaticFileWebHandler</WebHandler>
+    </WebHandlers>
+
+</stanalysis>

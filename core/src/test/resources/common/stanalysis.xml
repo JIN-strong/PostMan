@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<stanalysis>
+  <!--
+    List of classes that contains a static run(UserOptions, JavaSparkContext> method and are annotated
+    with org.stanalysis.feature.util.OperationMetadata
+  -->
+  <Operations>
+    <Operation>org.stanalysis.common.util.TestBaseClassScala</Operation>
+    <Operation>org.stanalysis.common.util.TestSubClassScala</Operation>
+    <Operation>org.stanalysis.common.util.OperationUtilTestOperations$TestBaseClass</Operation>
+    <Operation>org.stanalysis.common.util.OperationUtilTestOperations$TestSubClass</Operation>
+    <Operation>org.stanalysis.common.util.OperationUtilTestOperations$TestSubClass3</Operation>
+  </Operations>
+
+</stanalysis>

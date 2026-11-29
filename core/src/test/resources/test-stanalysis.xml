@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<stanalysis>
+    <Operations>
+        <Operation>Op1</Operation>
+        <Operation>Op2</Operation>
+    </Operations>
+    <Operations>
+        <Operation>Op3</Operation>
+        <Operation>Op4</Operation>
+    </Operations>
+    <Indexers>
+        <Indexer>indexer1</Indexer>
+    </Indexers>
+</stanalysis>
